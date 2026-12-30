@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <a href="index.html">cv</a>
+    <p>For more enquiries, please contact me with the links below</p>
+    <form action="https://htmlbadguy.org/post" method="post">
+        <p>
+        <fieldset><legend>APPLICANTS DETAILS</legend>
+            <label for="Full Name">Full Name:</label>
+            <input type="text" id="Full Name" name="Full Name" required placeholder="Richard Osanebi">
+        </p>
+        
+    <p><label for="email">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="richard.osanebi@example.com">
+    </p>
+
+    <p><label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <input type="checkbox" id="showPassword" onclick="togglePasswordVisibility()"> Show Password
+    </p>
+    <p><label for="DOB">Date of Birth:</label>
+        <input type="date" id="DOB" name="DOB" required>
+    </p>
+    <p><label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required> Male
+        <input type="radio" id="female" name="gender" value="female" required> Female
+    </p>
+
+    <fieldset><legend>COURSES</legend>
+    <select id="course" name="course" required>
+        <option value="">Select a course</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python</option>
+    </select>
+   </fieldset> 
+    <textarea id="message" name="message" placeholder="Enter your message here..." maxlength="200"></textarea>
+    </fieldset>
+    <button type="submit">Submit</button> <button type="reset">Reset</button>
+  
+</form>
+</body>
+</html>
